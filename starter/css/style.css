@@ -1,0 +1,15 @@
+h1,
+h2 {
+    font-family: Tahoma, sans-serif;
+    color: #1b4f72;
+}
+
+.schedule>li {
+    font-weight: 700;
+    color: rgb(27 79 114 / 1);
+}
+
+.schedule>li>ul {
+    font-weight: 400;
+    color: rgb(61 61 61 / 1);
+}
